@@ -13,9 +13,6 @@ benchmark (Diebold–Mariano p = 0.012) and beats HAR-RV in all 5 walk-forward b
 | GARCH(1,1) | 0.403 | 0.099 | 0.066 | 0.14 |
 | HAR-RV (benchmark) | 0.410 | 0.100 | 0.070 | 0.13 |
 
-## Try it in Google Colab (no installation)
-Open `volatilidad_qqq.ipynb` in Colab, go to the last cell, pick a date and run it.
-
 ## Run it locally (Python 3.12+)
 ```bash
 git clone https://github.com/JesusHigueraSKY/QQQ_volatility-forecasting
@@ -41,9 +38,3 @@ To retrain the final model from scratch (5 seeds, under a minute on CPU): `pytho
 | `demo.py` | Forecast for any date from the command line |
 | `entrenar_v1.py` | Retrains the final model and prints test metrics |
 | `HistoricalData_*.csv` | Daily QQQ data from Nasdaq, Nov 2016 – Nov 2026 |
-
-## Team
-Built with Montserrat Carrera Leal and Luis López Horcasitas
-([original repository](https://github.com/moonleaal/qqq-volatility-forecasting)).
-My part: data collection and cleaning, exploratory analysis, and the implementation, training
-and evaluation of the LSTM in PyTorch.
