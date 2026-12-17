@@ -7,7 +7,7 @@ volatility of the next 5 trading days.
 **Main result:** on the 2024–2026 test set, the LSTM improves QLIKE by ~13% over the HAR-RV
 benchmark (Diebold–Mariano p = 0.012) and beats HAR-RV in all 5 walk-forward blocks.
 
-| Model (test, 2024–2026) | QLIKE ↓ | RMSE | MAE | R² |
+| Model (test, 2024–2026) | QLIKE | RMSE | MAE | R² |
 |---|---|---|---|---|
 | **LSTM (final, V1)** | **0.358** | 0.091 | 0.063 | 0.28 |
 | GARCH(1,1) | 0.403 | 0.099 | 0.066 | 0.14 |
